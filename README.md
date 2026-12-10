@@ -16,25 +16,17 @@ A see-through, pencil-drawn todo app for macOS 26+. Write per day; check an item
 
 ## 빌드 | Build
 
-필요한 것 | Requirements: macOS 26, Xcode 26, [XcodeGen](https://github.com/yonaskolb/XcodeGen)
+필요한 것 | Requirements: macOS 26, Xcode 26, Xcode에 로그인한 Apple ID (Xcode > Settings > Accounts)
 
 ```bash
-brew install xcodegen
+./scripts/setup.sh
 ```
 
-```bash
-cp Configs/Local.xcconfig.example Configs/Local.xcconfig
-```
+이 스크립트가 XcodeGen을 받고(Homebrew 불필요), Team ID를 찾아 `Configs/Local.xcconfig`를 만들고, Xcode 프로젝트를 열어줍니다. Xcode에서 ⌘R로 실행하세요.
+The script fetches XcodeGen (no Homebrew needed), detects your Team ID, writes `Configs/Local.xcconfig`, and opens the project. Press ⌘R in Xcode.
 
-`Configs/Local.xcconfig` 에 Team ID와 번들 ID 접두사를 적어주세요. 무료 Apple ID 팀도 Mac에서는 실행됩니다.
-Fill in your Team ID and bundle ID prefix. A free Apple ID team works for running on your own Mac.
-
-```bash
-xcodegen generate && open SideTodo.xcodeproj
-```
-
-Xcode에서 `SideTodo` 스킴을 선택하고 실행(⌘R)하면 됩니다. 위젯은 데스크톱 우클릭 > 위젯 편집에서 "Side Todo"를 찾아 추가하세요.
-Pick the `SideTodo` scheme and run (⌘R). Add the widget from desktop right-click > Edit Widgets.
+위젯은 데스크톱 우클릭 > 위젯 편집에서 "Side Todo"를 찾아 추가하세요.
+Add the widget from desktop right-click > Edit Widgets.
 
 ## 구조 | Layout
 
