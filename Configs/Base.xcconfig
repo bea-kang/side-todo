@@ -1,0 +1,11 @@
+// Shared build settings. Put your own values in Configs/Local.xcconfig (gitignored).
+// 공용 빌드 설정입니다. 개인 값은 Configs/Local.xcconfig 에 적어주세요 (git 제외).
+
+BUNDLE_ID_PREFIX = com.example
+DEVELOPMENT_TEAM =
+
+// App <-> Widget shared container. On macOS a team-prefixed group needs no extra registration.
+// 앱과 위젯이 같이 쓰는 저장 공간입니다.
+APP_GROUP_ID = $(DEVELOPMENT_TEAM).$(BUNDLE_ID_PREFIX).sidetodo
+
+#include? "Local.xcconfig"

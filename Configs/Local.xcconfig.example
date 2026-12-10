@@ -1,0 +1,8 @@
+// Copy to Configs/Local.xcconfig and fill in.
+// Configs/Local.xcconfig 로 복사한 뒤 값을 채워주세요.
+
+// Xcode > Settings > Accounts 에서 확인 가능한 10자리 Team ID
+DEVELOPMENT_TEAM = ABCDE12345
+
+// 본인 도메인을 거꾸로 쓴 형태 (예: com.yourname)
+BUNDLE_ID_PREFIX = com.yourname
